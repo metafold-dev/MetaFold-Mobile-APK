@@ -1,0 +1,8 @@
+# APK dosyaları GitHub Releases asset olarak yüklenecek.
+*.apk
+*.aab
+
+# Gereksiz yerel dosyalar
+.DS_Store
+Thumbs.db
+desktop.ini
